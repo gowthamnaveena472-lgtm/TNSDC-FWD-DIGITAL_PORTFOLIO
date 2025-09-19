@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naveena | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Naveena</h1>
+    <p>Computer Science Student | Web Developer | Java Enthusiast</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I’m <strong>Naveena</strong>, a dedicated Computer Science student who loves
+      designing creative websites, coding in Java, and exploring UI/UX.  
+      I enjoy problem-solving, teamwork, and contributing to meaningful projects.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">HTML & CSS – 95%</div>
+      <div class="skill">JavaScript – 85%</div>
+      <div class="skill">Java Programming – 80%</div>
+      <div class="skill">UI/UX Design – 75%</div>
+    </div>
+  </section>
